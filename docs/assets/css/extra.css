@@ -139,6 +139,16 @@
   margin: 0;
 }
 
+/* a linked pill keeps the same text color as the others; theme accent on hover */
+.md-typeset .cred-pill a {
+  color: inherit;
+}
+
+.md-typeset .cred-pill a:hover,
+.md-typeset .cred-pill a:focus {
+  color: var(--md-accent-fg-color);
+}
+
 /* ============ HOME: about section ============ */
 .about-section {
   display: flex;
@@ -424,6 +434,7 @@
 
 .timeline-entry h3 {
   margin-top: 0;
+  overflow-wrap: normal; /* on narrow screens, wrap below the date pill instead of splitting a word */
 }
 
 /* ============ EXPERIENCE: education cards ============ */

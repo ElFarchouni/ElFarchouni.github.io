@@ -95,6 +95,32 @@ Multidisciplinary scientific background.
 
 </div>
 
+## Scientific Leadership & Professional Service
+
+<div class="timeline" markdown>
+
+<div class="timeline-entry" markdown>
+<span class="date-pill">Selected Dec 2026</span>
+
+### Secretary, YRI Network Leadership Team
+
+**ANTICIPATE COST Action (CA24144)**
+
+Selected to serve on the Young Researchers and Innovators (YRI) Network Leadership Team, supporting the coordination of network activities and communication among early-career researchers and innovators.
+
+Role responsibilities include:
+
+- Coordinating network meetings and supporting their organization.
+- Preparing meeting records and following up on agreed actions.
+- Facilitating communication among network members and supporting scientific exchange.
+
+[:material-open-in-new: Official COST Action website](https://www.cost.eu/actions/CA24144/){ .pub-link }
+[:material-open-in-new: ANTICIPATE website](https://cost-anticipate.eu/){ .pub-link }
+
+</div>
+
+</div>
+
 ## Awards
 
 <div class="pub-card award-card" markdown>

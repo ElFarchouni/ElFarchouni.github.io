@@ -31,6 +31,7 @@ CHECKLIST FOR THIS PAGE:
 <div class="cred-pill" markdown>:material-flask: **6 peer-reviewed publications**</div>
 <div class="cred-pill" markdown>:material-trophy: **Best Poster Award, EUniWell Workshop 2025**</div>
 <div class="cred-pill" markdown>:material-earth: **Morocco–Italy cotutelle PhD**</div>
+<div class="cred-pill" markdown>:material-account-group: [**YRI Network Secretary, ANTICIPATE COST Action (CA24144)**](experience.md#scientific-leadership-professional-service)</div>
 </div>
 
 ---
@@ -75,6 +76,16 @@ GeoAI, and water-resource decision support.
 ---
 
 ## News & Highlights
+
+<div class="pub-card" markdown>
+<span class="pub-badge pub-badge--first">Scientific Leadership</span><span class="date-pill">December 2026</span>
+
+**Selected for the ANTICIPATE YRI Network Leadership Team.**
+Selected as Secretary of the Young Researchers and Innovators (YRI) Network Leadership Team within ANTICIPATE COST Action (CA24144), an international research network focused on extended-range multi-hazard prediction and early warning. The role supports network coordination, communication and scientific exchange among young researchers and innovators.
+
+[ANTICIPATE COST Action :material-open-in-new:](https://cost-anticipate.eu/){ .md-button }
+[YRI Network announcement :material-open-in-new:](https://cost-anticipate.eu/news/launch-of-the-anticipate-young-researchers-and-innovators-yri-network/){ .md-button }
+</div>
 
 <div class="pub-card" markdown>
 <span class="pub-badge pub-badge--first">Journal · First Author</span><span class="pub-badge pub-badge--journal">New Publication</span><span class="date-pill">November 2026</span>
